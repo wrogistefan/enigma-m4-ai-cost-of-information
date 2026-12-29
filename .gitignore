@@ -1,0 +1,8 @@
+.env
+*.key
+secrets/
+private_messages/
+__pycache__/
+*.pyc
+.vscode/
+.venv/

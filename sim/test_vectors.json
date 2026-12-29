@@ -1,0 +1,11 @@
+[
+  {
+    "_note": "Placeholder only; no historical verification vectors are included yet.",
+    "schema": {
+      "id": "string",
+      "ciphertext": "string",
+      "expected_plaintext": "string",
+      "verification_source": "string"
+    }
+  }
+]
