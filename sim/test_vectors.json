@@ -1,11 +1,11 @@
 [
   {
-    "_note": "Placeholder only; no historical verification vectors are included yet.",
+    "_note": "Placeholder only. Replace/extend only when pinned historical M4 simulator verification vectors and sources are attached.",
     "schema": {
-      "id": "string",
-      "ciphertext": "string",
-      "expected_plaintext": "string",
-      "verification_source": "string"
+      "id": "Stable, unique vector identifier (string)",
+      "ciphertext": "Exact simulator input for the vector (string)",
+      "expected_plaintext": "Independently verified expected plaintext (string)",
+      "verification_source": "Citation or provenance record sufficient to audit verification (string)"
     }
   }
 ]

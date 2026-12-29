@@ -19,16 +19,19 @@ Per-run caps:
 
 ## Repository layout
 
-- `protocol/` — preregistration and procedural-sheet placeholders, prompts,
-  and the scoring rubric.
+- `protocol/` — v1.5 preregistration draft, I-3 procedural sheet, isolated
+  condition prompts, and the scoring rubric.
 - `sim/` — deterministic N1 text normalization utility, its unit tests, and a
   placeholder for historical M4 verification test vectors.
 - `commitments/` — location for pre-run salted SHA-256 commitments only.
 - `runs/` — run logs and a deviations audit table.
 - `analysis/` — minimal outcome-counting script for JSONL run logs.
 
-Run logs are expected to be JSON Lines: one JSON object per line, with an
-`outcome_code` field containing an outcome code from the rubric.
+Run summaries are expected as JSON Lines: one JSON object per planned run,
+with a unique `run_id`, a `status` (`unstarted`, `in_progress`, `completed`,
+or `not_applicable`), and an `outcome_code` for completed or NA runs.
+`analysis/summarize_runs.py` validates these records and prints a Markdown
+count table, keeping unstarted and NA runs distinct.
 
 ## Outcome codes
 
